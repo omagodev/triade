@@ -756,7 +756,6 @@ body.playing20 #sheet,body.playing20 #ui,body.playing20 #touch11,body.playing20 
 .steps23 .done23{background:#174752;border:1px solid #5cd5b5;color:#adf7e5}
 @media(max-width:520px){.heading23{padding:15px 89px 14px 13px}.heading23 svg{width:106px;height:68px;right:-10px}.steps23>div{flex-basis:100%;padding:7px 10px}}
 
-#turn24{display:none}
 #audioHelp24{position:fixed;z-index:9000;top:calc(12px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);color:#132742;background:#ffda7a;font-size:14px;font-weight:bold;padding:10px 16px;border-radius:26px;border:2px solid #132742;box-shadow:0 3px #132742;white-space:nowrap;touch-action:manipulation}
 #boot{z-index:10000;background:radial-gradient(ellipse at bottom,#295b76,#10203e 75%);text-align:center}
 #boot div{width:min(86vw,450px);letter-spacing:normal;text-transform:none}
@@ -765,10 +764,6 @@ body.playing20 #sheet,body.playing20 #ui,body.playing20 #touch11,body.playing20 
 #boot button{margin-top:15px;color:#132742;background:#ffda7a;padding:10px 14px;border-radius:18px}
 #boot i{display:block;width:36px;height:36px;border-radius:50%;border:4px solid #6ee8da44;border-top-color:#72edd7;animation:spinner24 .85s infinite linear;margin:auto}
 @keyframes spinner24{to{transform:rotate(360deg)}}
-@media(orientation:portrait) and (max-width:600px){
- .touch11 #turn24{display:flex;align-items:center;justify-content:center;gap:8px;font-size:13px;line-height:1.25;color:#e7faff;font-weight:700;margin:4px auto 14px}
- #turn24 svg{width:31px;height:26px;color:#82f5de;stroke-width:2.6}
-}
 @media(orientation:landscape) and (max-height:600px){
  .touch11{--left11:calc(12px + env(safe-area-inset-left));--right11:calc(12px + env(safe-area-inset-right));--bottom11:max(10px,env(safe-area-inset-bottom));--top11:max(8px,env(safe-area-inset-top))}
  .touch11 #start7{padding-inline:max(var(--left11),6vw) max(var(--right11),6vw)}
@@ -788,10 +783,27 @@ body.playing20 #sheet,body.playing20 #ui,body.playing20 #touch11,body.playing20 
 #picture26{width:100%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:10px 0 14px;padding:10px 12px;background:#234260;border:1px solid #84c7dd69;border-radius:14px;font-weight:700;font-size:14px;color:#fff6df}
 #graphics26{background:#ffda80;color:#152844;border:0;border-radius:10px;padding:8px 10px;font:inherit;font-size:16px;min-height:42px}
 
+#portrait27{margin:0;position:fixed;inset:0;z-index:50000;max-width:none;max-height:none;width:100vw;height:100vh;height:100dvh;padding:0;border:0;background:radial-gradient(ellipse at 50% 42%,#2e5785 0,#192f5a 46%,#101c3d 85%);color:#fff4d6;overflow:hidden;text-align:center;touch-action:none;user-select:none;font-family:Space,Arial,sans-serif}
+#portrait27:not([open]){display:none}
+#portrait27[open]{display:flex;flex-direction:column;align-items:center;justify-content:center}
+#portrait27::backdrop{background:#101c3d}
+.upright27 body>:not(#portrait27){visibility:hidden!important;pointer-events:none!important}
+#portrait27 .sky27{position:absolute;inset:0;opacity:.6;background:radial-gradient(circle,#ffe6ae 1.2px,transparent 1.7px) 9px 22px/127px 159px,radial-gradient(circle,#a0e8ff 1px,transparent 1.7px) 27px 2px/83px 115px,radial-gradient(circle,#fff 1px,transparent 1.6px) 20px -29px/219px 107px;mask-image:linear-gradient(black,transparent 44%,transparent 66%,black)}
+#portrait27 .orbit27{position:relative;width:100%;padding:0 16px 4vh}
+#portrait27 .name27{font-size:13px;color:#92f5de;letter-spacing:.42em;font-weight:700;padding-left:.42em}
+#portrait27 svg{display:block;width:min(78vw,43vh,345px);height:auto;stroke:none;fill:none;margin:2.5vh auto}
+#portrait27 #phone27{transform-origin:159px 154px;animation:tilt27 3.6s ease-in-out infinite}
+@keyframes tilt27{0%,12%,92%,100%{transform:rotate(0)}35%,46%{transform:translateY(-22px) rotate(-90deg) scale(.8)}69%{transform:rotate(4deg)}78%{transform:rotate(-1deg)}}
+@media(prefers-reduced-motion:reduce){#portrait27 #phone27{animation:none}}
+#portrait27 h1{margin:0 0 10px;font:700 clamp(35px,10.8vw,54px)/1 Cond,Arial,sans-serif;text-transform:uppercase;letter-spacing:.02em}
+#portrait27 p{font-size:clamp(15px,4.1vw,19px);line-height:1.4;max-width:295px;margin:0 auto;color:#e7f5ff}
+#portrait27 .tip27{position:absolute;bottom:max(6vh,calc(env(safe-area-inset-bottom) + 16px));padding:0 15px;max-width:324px;color:#bbd3e7;font-size:14px;line-height:1.42}
+@media(max-height:500px){#portrait27 .tip27{bottom:12px;font-size:12px}#portrait27 svg{width:37vh;margin:1vh auto}}
+
 #how25{position:absolute;top:max(12px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));display:flex;gap:6px;align-items:center;background:#10213ad9;color:#fff6d8;border:1px solid #ffe5a482;box-shadow:0 3px 8px #10213a40;border-radius:30px;font-weight:700;font-size:13px;min-height:42px;padding:7px 14px;text-shadow:none}
 #how25 svg{color:#ffc85a;stroke-width:2.6}
 #how25[hidden],.app25 #how25{display:none!important}
-@media (orientation:portrait){.touch11 #mainBox7:has(#how25:not([hidden])) #turn24{display:none}.touch11 #how25{position:static;margin:0 auto 12px;white-space:nowrap}}
+@media (orientation:portrait){.touch11 #how25{position:static;margin:0 auto 12px;white-space:nowrap}}
 #install25{box-sizing:border-box;width:min(480px,92vw);max-height:calc(96dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom));padding:22px;border-radius:24px;border:2px solid #587489;background:#142745;color:#faf5e5;box-shadow:0 18px 70px #07112acc;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;margin:auto}
 #install25::backdrop{background:#05112ec9;backdrop-filter:blur(7px)}
 #install25 header{display:flex;align-items:center;gap:14px}
@@ -1055,7 +1067,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
  }
  addEventListener('error',ev=>{if(boot.isConnected)fail24(/WebGL/i.test(ev.message||'')?'O navegador não conseguiu abrir os gráficos 3D. Feche outras abas e tente novamente.':'Não foi possível iniciar o jogo.')})
  const script=document.createElement('script')
- script.src='./triade-43d274120981.js'
+ script.src='./triade-45f7ce383567.js'
  script.onerror=()=>fail24('Falha ao baixar o jogo. Confira a conexão e tente de novo.')
  document.body.appendChild(script)
 })()</script></body></html>
