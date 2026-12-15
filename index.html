@@ -642,79 +642,61 @@ body:has(#songCard16:not([hidden])) #mission{display:none}
 @media(max-height:540px){.touch11 #songCard16:has(.clue19){width:244px}.touch11 #songCard16 .clue19{font-size:12px;max-width:220px}}
 
 #songCard16 [data-pick19]{background:#ffdb81;color:#192943;cursor:pointer}#songCard16 [data-pick19="1"]{background:#9ae5da}
-body.playing20 #sheet,body.playing20 #ui,body.playing20 #touch11,body.playing20 #aim7,body.playing20 #songCard16,body.playing20 #toast,body.playing20 #radio18,body.playing20 #drift17{display:none!important}
-#tools #arcadeButton20{background:#ffdb78;color:#273454;border:2px solid #fff2ba;box-shadow:0 3px #935034}
-.touch11 #tools #arcadeButton20{display:none}
-#arcade20{position:fixed;inset:0;display:grid;place-items:center;z-index:9999;background:#101a38a6;backdrop-filter:blur(7px);overflow:auto;padding:12px;color:#222f51;text-shadow:none;overscroll-behavior:contain}
-#arcade20 section{width:min(100%,880px);background:#fff7df;border:4px solid #1c2948;outline:2px solid #fff7dd;box-shadow:0 9px #c87e52,0 13px 0 2px #19243c,0 28px 65px #11142c9c;border-radius:30px;padding:18px 22px 15px;margin-bottom:12px}
-#arcade20 header{display:flex;align-items:center;gap:13px}
-#arcade20 header div{margin-right:auto}
-#arcade20 h2{font:bold 32px/1.12 Space,sans-serif;letter-spacing:-1.3px;color:#1f2d51;margin:3px 0}
-#arcade20 small{font-size:12px;text-transform:uppercase;letter-spacing:1.4px;color:#a64233;font-weight:700}
-#arcade20 button{font-weight:700;touch-action:manipulation}
-#arcade20 button:hover{transform:none;filter:brightness(1.05)}
-#arcade20 header button,#arcade20 .badge20{width:42px;height:42px;border:2px solid #212d51;border-radius:50%;font-size:25px;background:#ff9372;box-shadow:0 3px #ba633e}
-#arcade20 #pause20{background:#a3e4dc;font-size:20px;box-shadow:0 3px #65b7b6}
-#arcade20 .badge20{display:grid;place-items:center;font-size:17px;width:auto;padding:0 16px;border-radius:30px;background:#ffcf68;box-shadow:0 3px #e6a140}
-#arcade20 footer{text-align:center;font-size:16px;font-weight:600;line-height:1.32;margin:12px 10px 0}
-#list20{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:16px 0 19px}
-#list20 button{display:block;position:relative;overflow:hidden;background:var(--tone);border:3px solid #1c2a4e;box-shadow:0 4px #1c2a4e;border-radius:20px;text-align:left}
-#list20 button:hover{transform:translateY(-3px) rotate(-1deg)}
-#arcade20 canvas{position:static;display:block;width:100%;height:auto;touch-action:none}
-#list20 canvas{pointer-events:none;border-bottom:2px solid #1c2a4e}
-#list20 span{display:block;padding:12px 9px 15px 13px}
-#list20 small{display:block;font-size:10px;letter-spacing:1px;color:#283454}
-#list20 b{display:block;letter-spacing:-.5px;font-size:clamp(15px,2.2vw,20px);line-height:1.1;margin-top:5px}
-#list20 i{position:absolute;right:9px;top:9px;width:32px;height:32px;border-radius:50%;background:#fff4c6;color:#293256;display:grid;place-items:center;font:700 23px/1 Space;border:2px solid #1b2c4d}
-#arcade20 #play20{width:min(100%,880px,calc((100dvh - 236px)*1.82 + 44px))}
-#read20{display:flex;align-items:center;gap:16px;margin:10px 0 12px;font-size:16px;font-variant-numeric:tabular-nums}
-#read20 div{flex:1;height:14px;background:#253456;border:3px solid #253456;border-radius:12px;overflow:hidden}
-#read20 i{display:block;transform-origin:left;height:100%;border-radius:10px}
-#field20{position:relative;border-radius:18px;overflow:hidden;outline:3px solid #1c2948;background:#233255}
-#pop20{position:absolute;inset:0;display:grid;place-items:center;text-align:center;background:#0c153544}
-#pop20>div{max-width:95%;display:grid;gap:11px;justify-items:center;background:#162442f0;border:2px solid #fffbdfbc;color:#fff5d9;border-radius:22px;padding:23px 35px;box-shadow:0 6px #0f1c3d7d}
-#pop20 b{font-size:27px;line-height:1.15;letter-spacing:-.7px}
-#pop20 span{font-size:15px;font-weight:600;color:#cceeea}
-#pop20>div>div{display:flex;gap:10px;justify-content:center}
-#pop20 button{border-radius:14px;background:#9be7db;color:#202646;box-shadow:0 4px #528c91;padding:12px 19px;font-size:16px}
-#pop20 #go20{background:#ffd36e;box-shadow:0 4px #d58945}
-@media(max-width:650px){
- #arcade20{padding:9px}
- #arcade20 section{border-radius:21px;padding:13px 9px 12px}
- #arcade20 #play20{width:100%}
- #arcade20 header{gap:7px}
- #arcade20 small{font-size:10px;letter-spacing:.6px}
- #arcade20 h2{font-size:clamp(17px,5.4vw,27px);letter-spacing:-.6px}
- #arcade20 footer{font-size:14px;margin:13px 2px 0}
- #arcade20 header button{width:36px;height:36px;flex:none}
- #arcade20 .badge20{height:34px;padding:0 10px;font-size:14px}
- #read20{font-size:13px;gap:7px}
- #list20{grid-template-columns:repeat(2,1fr);gap:12px 8px}
- #list20 span{padding:8px 6px 10px}
- #list20 b{font-size:clamp(12px,3.65vw,17px)}
- #list20 i{width:25px;height:25px;font-size:16px;right:4px;top:4px}
- #list20 small{font-size:9px}
- #pop20>div{padding:12px 11px;gap:7px;border-radius:15px}
- #pop20 b{font-size:19px}
- #pop20 span{font-size:12px}
- #pop20 button{padding:10px 11px;font-size:13px}
+#trial28{position:fixed;top:calc(14px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);width:min(418px,65vw);background:#122849ee;border:2px solid #fff1ce;border-radius:20px;box-shadow:0 4px #0d183580,0 10px 20px #10233a3d;color:#fff9ea;padding:11px 16px 13px;z-index:60;font:600 15px/1.3 Space;touch-action:none;text-align:left}
+#trial28 header,#trial28 footer,.seal28{display:flex;align-items:center;gap:9px}
+#trial28 header strong{color:#ffdb83;font-size:18px;margin-right:auto}
+#trial28 small{color:#92f7df;white-space:nowrap}
+#trial28 p{margin:3px 0 5px}
+#trial28 button{border-radius:14px;box-shadow:0 3px #b07144;border:2px solid #17274a;padding:6px 14px;font:700 16px Space;background:#ffd263;color:#192a47;cursor:pointer;touch-action:none;user-select:none}
+#trial28 button:active,.press28{background:#73ead0!important;color:#163455!important}
+#trial28 header button{box-shadow:none;background:#ffc0a3;padding:0;width:30px;min-height:30px;font-size:21px}
+#trial28 footer{justify-content:center;gap:15px}
+#trial28 footer button{min-width:78px}
+.target28{position:relative;height:12px;margin:12px 5px;background:#64728c;border-radius:10px}
+.target28 i,.target28 b{position:absolute;top:0;height:100%;border-radius:10px;background:#60ebbb}
+.target28 b{top:-5px;height:22px;width:9px;transform:translateX(-50%);background:#fff4d6;box-shadow:0 0 0 2px #2b3451}
+.field28 :is(#lesson8,#short21,#songCard16,#guide,#mission,#tools,#compass,#hint,#drift17,#postcard,#radio18,#note21,#marker,#more11,#tip11,.reality,#controls,#legend,#use11,#spell11),.focus28 #pad11{display:none!important}
+#note21{bottom:calc(15% + 54px);z-index:15;max-width:min(480px,46vw);cursor:pointer}
+.oil28{margin:8px 0;padding:9px 12px;background:#fae7c4;border-radius:12px;font-size:13px;color:#263859}
+.oil28 strong{display:block;color:#16635f}
+.drop28{background:#c2f5d9;border-radius:9px;color:#184941;font-size:12px;padding:3px 6px;white-space:nowrap}
+.drop28.lack{background:#ffd2b4;color:#8e331a}
+.seal28{justify-content:space-between;margin:10px 0;background:#f6e7ca;padding:12px;border-radius:14px;color:#23385b}
+.seal28 span{font-size:13px;opacity:.7}
+.seal28 .done{opacity:1;color:#147660}
+.seal28 .now{opacity:1;font-weight:700;border-bottom:2px solid #e9864f}
+@media(max-height:550px),(max-width:900px){
+ #trial28{top:6px;width:46vw;padding:5px 11px 8px;font-size:12px;border-radius:14px}
+ #trial28 header strong{font-size:14px}#trial28 header button{min-height:26px;width:26px}
+ #trial28 footer button{min-width:64px;font-size:14px;padding:7px 13px}
+ #trial28 p{margin:1px 0 3px}.target28{margin:7px 5px;height:9px}.target28 b{height:18px}
+ #note21{bottom:calc(var(--bottom11,0px) + 96px);width:39vw;font-size:12px;padding:7px 12px;line-height:1.28}
+ #note21 b{font-size:11px}
 }
-@media(max-height:590px) and (orientation:landscape){
- #arcade20{padding:5px}
- #arcade20 #play20{width:min(100%,calc((100dvh - 58px)*1.818 + 206px));display:grid;grid-template-columns:minmax(0,1fr) 176px;grid-template-rows:auto auto 1fr;gap:5px 13px;padding:9px 12px;border-radius:20px}
- #play20 #field20{grid-area:1/1/4/2;align-self:center}
- #play20 header,#play20 footer,#play20 #read20{grid-column:2}
- #arcade20 #play20 header{flex-wrap:wrap;justify-content:center;gap:5px}
- #play20 header div{width:100%;text-align:center}
- #arcade20 #play20 header button{width:30px;height:30px;font-size:17px}
- #arcade20 #play20 h2{font-size:17px}
- #arcade20 #play20 small{font-size:9px}
- #play20 #read20{font-size:12px;gap:4px;flex-wrap:wrap;justify-content:space-between;margin:6px 0}
- #play20 #read20 div{order:3;flex-basis:100%;height:10px}
- #arcade20 #play20 footer{font-size:12px;margin:0 2px;align-self:center}
- #pop20>div{padding:14px;gap:8px}
- #pop20 b{font-size:21px}
+.field28 :is(#location,#resident,#pin8,#toast,#hint,#controls,#pack,#short21,#tabs,#dash){display:none!important}
+body #note21{bottom:calc(15% + 48px);pointer-events:auto}
+@media(max-height:550px),(max-width:900px){
+ body #note21{bottom:auto;top:calc(7px + env(safe-area-inset-top));width:40vw;padding:7px 12px;font-size:12px}
+ #trial28{transform:none;left:calc(8px + env(safe-area-inset-left));top:8px;width:min(32vw,275px)}
+ #trial28 header{flex-wrap:wrap;gap:2px}
+ #trial28 header strong{width:calc(100% - 33px)}
+ #trial28 header small{order:3;width:100%;font-size:11px}
+ #trial28 footer{gap:5px}
+ #trial28 footer button{min-width:0;flex:1}
+ .focus28 #trial28 p{margin-bottom:6px}
+ .field28 #lyric{bottom:8px}
 }
+
+@media(min-width:901px) and (max-width:1270px) and (min-height:551px){
+ body #note21{bottom:calc(24% + 55px)}
+}
+@media(max-width:740px) and (max-height:550px){
+ body #note21{left:53%;width:38vw;font-size:11px}
+ #trial28 header strong{font-size:12px}
+}
+#sheet .seal28 button{background:#247978;color:#fff;padding:9px 12px;font-weight:bold;border-radius:13px}
+#sheet .seal28 button:disabled{background:#dccaa9;color:#5e4e41;opacity:1}
+
 #sheet .station21{display:flex;gap:14px;flex-wrap:wrap;align-items:center;border:2px solid #ebc47c;border-radius:19px;color:#263454;padding:14px;background:linear-gradient(125deg,#fff9e3,#ffedc4);margin:12px 0 18px}
 .station21 .badge21{background:#fffdfa;border:2px solid #f1ca91;padding:5px;border-radius:15px}
 .station21 svg,.instructions21 svg{width:51px;height:51px}
@@ -1067,7 +1049,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
  }
  addEventListener('error',ev=>{if(boot.isConnected)fail24(/WebGL/i.test(ev.message||'')?'O navegador não conseguiu abrir os gráficos 3D. Feche outras abas e tente novamente.':'Não foi possível iniciar o jogo.')})
  const script=document.createElement('script')
- script.src='./triade-45f7ce383567.js'
+ script.src='./triade-480569ea8ab6.js'
  script.onerror=()=>fail24('Falha ao baixar o jogo. Confira a conexão e tente de novo.')
  document.body.appendChild(script)
 })()</script></body></html>
