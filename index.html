@@ -887,6 +887,42 @@ body.indoors30 #sheet:not(.satchel10) article{position:relative;width:100%;heigh
  .indoors30 .caption30{font-size:13px}
 }
 
+body.indoors30 #ui,body.indoors30 #flash,body.indoors30 #memory,body.indoors30 #think30,body.indoors30 #note21{display:none!important}
+body.indoors30 #sheet:not(.satchel10),body.indoors30 #sheet:not(.satchel10) article{border-radius:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:transparent!important;max-width:none!important;max-height:none!important;padding:0!important;overflow:hidden!important;width:100%!important;height:100%!important;touch-action:none}
+.living31{position:fixed;inset:0;pointer-events:auto;touch-action:none;user-select:none}
+.living31 #out30{bottom:auto;top:max(4%,env(safe-area-inset-top));background:#fff0c8}
+.living31 .caption30{color:#ffedbf;font-size:14px;pointer-events:none}
+.living31 .caption30 span{color:white}
+#stick31,#joy31{position:absolute;border-radius:50%;touch-action:none;display:grid;place-items:center}
+#stick31{width:clamp(86px,23dvh,128px);aspect-ratio:1;bottom:7%;left:max(5%,env(safe-area-inset-left));background:#1d395170;border:3px solid #fff5c999;box-shadow:0 3px 0 #14243970,inset 0 4px 16px #17374c6b;cursor:move}
+#joy31{width:48%;aspect-ratio:1;border:3px solid #fff2ca;background:#65c5b6;box-shadow:0 4px #133844af,inset 0 -5px #268a90;pointer-events:none}
+#guide31,#use31{position:absolute;bottom:max(6%,env(safe-area-inset-bottom));border-radius:24px;font-weight:bold;font-size:clamp(13px,2.6dvh,18px);box-shadow:0 4px #162942}
+#guide31{left:50%;transform:translateX(-50%);padding:8px 16px;text-align:center;background:#203452ef;color:white;pointer-events:none;max-width:55vw}
+#sheet #use31{bottom:max(9%,env(safe-area-inset-bottom));right:max(5%,env(safe-area-inset-right));color:#153451;padding:14px 21px;background:#ffcb6a;border:3px solid #ffefc8;box-shadow:0 4px #b57044,0 6px #1b2f45;max-width:28vw}
+#pointer31{position:absolute;color:#ffe480;font-size:clamp(21px,5dvh,34px);transform:translate(-50%,-70%);-webkit-text-stroke:2px #753e32;filter:drop-shadow(0 2px 1px #31245280);pointer-events:none;animation:bob31 1.6s ease infinite}
+@keyframes bob31{50%{transform:translate(-50%,-95%)}}
+#shelf30{touch-action:pan-y}
+@media(max-height:480px){.living31 .caption30 span{font-size:11px}.living31 .caption30 strong{font-size:18px}#shelf30{padding:15px}#shelf30 p{margin:5px 0}#shelf30 h2{font-size:23px;margin:0}#shelf30 button{padding:8px;margin-top:6px}#guide31{font-size:12px}}
+@media(pointer:fine){#stick31{opacity:.5}#stick31:hover{opacity:1}}
+@media(prefers-reduced-motion:reduce){#pointer31{animation:none}}
+#sheet article:has(#neighborNext16)>div.small{display:none}
+#sheet article:has(#neighborNext16) #verseNow16{position:static}
+#sheet article:has(#neighborNext16) .story13 h3{margin:6px auto}
+@media(max-height:520px){
+ #sheet article:has(#neighborNext16){padding:13px 24px!important}
+ #sheet article:has(#neighborNext16) .seal13{float:left;margin:0 8px 0 0;width:54px;height:54px}
+ #sheet article:has(#neighborNext16) .seal13 svg{width:38px;height:38px}
+ #sheet article:has(#neighborNext16) .story13{padding:4px}
+ #sheet article:has(#neighborNext16) .story13 h2{margin:3px 0;font-size:22px}
+ #sheet article:has(#neighborNext16) .story13 h3{margin:4px 0;font-size:16px;clear:both}
+ #sheet article:has(#neighborNext16) .story13 p{font-size:15px;line-height:1.38;margin:7px auto 9px}
+ #sheet article:has(#neighborNext16) .story13 .voices16{margin:8px 0}
+ #sheet article:has(#neighborNext16) #verseNow16:not(:empty){margin-top:4px;padding:7px;font-size:14px}
+}
+#sheet .living31:has(#shelf30:not([hidden])) :is(#guide31,#use31,#pointer31,#stick31){visibility:hidden}
+#sheet .living31 #out30{background:#ffeec6}
+#sheet .living31 .letter31{margin:10px 0 0;color:#905628;font-size:.95em;text-align:center;font-weight:bold}
+
 #how25{position:absolute;top:max(12px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));display:flex;gap:6px;align-items:center;background:#10213ad9;color:#fff6d8;border:1px solid #ffe5a482;box-shadow:0 3px 8px #10213a40;border-radius:30px;font-weight:700;font-size:13px;min-height:42px;padding:7px 14px;text-shadow:none}
 #how25 svg{color:#ffc85a;stroke-width:2.6}
 #how25[hidden],.app25 #how25{display:none!important}
@@ -1154,7 +1190,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
  }
  addEventListener('error',ev=>{if(boot.isConnected)fail24(/WebGL/i.test(ev.message||'')?'O navegador não conseguiu abrir os gráficos 3D. Feche outras abas e tente novamente.':'Não foi possível iniciar o jogo.')})
  const script=document.createElement('script')
- script.src='./triade-f9ddce6a3a83.js'
+ script.src='./triade-24bd0ca4412a.js'
  script.onerror=()=>fail24('Falha ao baixar o jogo. Confira a conexão e tente de novo.')
  document.body.appendChild(script)
 })()</script></body></html>
